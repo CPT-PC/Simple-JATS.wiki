@@ -22,7 +22,7 @@ Checks:
 ```sh
 python --version  # Python 2.7.12
 unzip --version   # UnZip 6.00
-update-java-alternatives -l # java-1.8.0-openjdk-amd64 .. OpenJDK is ok for meTypeset?
+update-java-alternatives -l # java-1.8.0-openjdk-amd64 
 ```
 
 Now all ready to download and start meTypeset: 
@@ -31,5 +31,12 @@ cd /usr/local/
 git clone https://github.com/MartinPaulEve/meTypeset.git
 cd meTypeset
 ```
+But if you try `python bin/meTypeset.py`, an "ImportError: No module named lxml" will occur. It is solved by
+```sh
+apt-get install python-lxml # dependence
+#perhaps need also    apt install python-software-properties
+```
 
-
+## Open questions
+* OpenJDK is ok for meTypeset? 
+* 
