@@ -36,6 +36,11 @@ But if you try `python bin/meTypeset.py`, an "ImportError: No module named lxml"
 apt-get install python-lxml # dependence
 #perhaps need also    apt install python-software-properties
 ```
+```
+python bin/meTypeset.py docx tests/Sec004.docx /tmp/Sec004
+```
+working fine!
+
 
 ## Open questions
 * OpenJDK is ok for meTypeset? 
