@@ -1,0 +1,35 @@
+O [meTypeset](https://github.com/MartinPaulEve/meTypeset) é um sistema de conversão automática de arquivos OpenOffice em JATS... Criando manual em inglês para eventualmente poder colaborar com o grupo. 
+
+## Basic instalation
+Supposing a "nude UBUNTU env", and  supposing *root* user to simplify scripts (if not root, add `sudo` when necessary).
+
+1. The basic packages (libreoffice, python, etc.) 
+```sh
+# exports only if need (to avoid locale warnings from Perl?)
+export LC_CTYPE=en_US.UTF-8
+export LC_ALL=en_US.UTF-8
+
+sudo add-apt-repository ppa:libreoffice/ppa  # when need most recent versions
+apt-get update
+sudo apt-get install libreoffice  # there are "server option?"
+apt-get install  python
+apt-get install  unzip 
+apt-get install unoconv 
+```
+PS: no `apt-get install  basename`... but lets see...
+
+Checks:
+```sh
+python --version  # Python 2.7.12
+unzip --version   # UnZip 6.00
+update-java-alternatives -l # java-1.8.0-openjdk-amd64 .. OpenJDK is ok for meTypeset?
+```
+
+Now all ready to download and start meTypeset: 
+```sh
+cd /usr/local/
+git clone https://github.com/MartinPaulEve/meTypeset.git
+cd meTypeset
+```
+
+
