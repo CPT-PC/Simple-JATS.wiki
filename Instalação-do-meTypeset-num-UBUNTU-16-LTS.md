@@ -44,4 +44,16 @@ working fine!
 
 ## Open questions
 * OpenJDK is ok for meTypeset? 
-* 
+* ...
+
+## Complete
+
+to `--debug`  option 
+```sh
+apt-get install python-pip
+pip --version              # pip 8.1.1 from /usr/lib/python2.7/dist-packages (python 2.7)
+pip install --upgrade pip  # Successfully installed pip-9.0.1
+```
+
+`python bin/meTypeset.py docx tests/cabo/Cecilia2015.docx /tmp/tests/Cecilia  -d > lix`
+
