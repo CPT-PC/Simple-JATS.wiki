@@ -28,7 +28,7 @@ XML ou HTML5; Microformat, Microdata ou RDFa Lite, etc. As convenções do Simpl
 
 ## Estatísticas e decisões de projeto
 
-Algumas decisões, por exemplo de qual nível do XPath JATS interromper o detalhamento, são consensuais por não haverem alternativas. Os elementos básicos do `simpleJATS-level1" em diante são o `front`, `body` e `back`. Outras, um pouco mais complexas mas igualmente únicas, como a equivalencia entre as tags "article" no XML e no HTML5, ou a correspondência entre "sec" no XML e "section" no HTML5.
+Algumas decisões, por exemplo de qual nível do XPath JATS interromper o detalhamento, são consensuais por não haverem alternativas. Os elementos básicos do "simpleJATS-level1" em diante são o `front`, `body` e `back`. Outras, um pouco mais complexas mas igualmente únicas, como a equivalencia entre as tags "article" no XML e no HTML5, ou a correspondência entre "sec" no XML e "section" no HTML5.
 
 Outras requerem estatísticas de uso e uma série de considerações metodológicas e de curadoria. Tais como apreciar as decisões do SchemaOrg, do JATS4r, e dar preferência para o HTML5 quando houver ambiguidade. 
 
