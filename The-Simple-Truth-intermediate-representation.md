@@ -1,6 +1,6 @@
-Official scientific, technical and legal documents are used as "proof of Truth", that is, as [evidence](https://en.wikipedia.org/wiki/Evidence_(law)) in scientific, technical and juridical decisions. The "official" classification comes with the "authoritative communit" of each branch:
+Official scientific, technical and legal documents are used as "proof of Truth", that is, as [evidence](https://en.wikipedia.org/wiki/Evidence_(law)) in scientific, technical and juridical decisions. The "official" classification comes with the "authoritative community" of each branch:
 
-* "Oficial scientific documents" are produced by [academic journals](https://en.wikipedia.org/wiki/Academic_journal), and are titically *scholary articles* that was submited to a [scholarly peer review](https://en.wikipedia.org/wiki/Scholarly_peer_review) process and to a [legal deposit](https://en.wikipedia.org/wiki/Legal_deposit), and later are archived in a [permanent scientific repository](https://en.wikipedia.org/wiki/Digital_library) (as PubMed Central ou SciELO). The main document format the repositories is [JATS](https://en.wikipedia.org/wiki/Journal_Article_Tag_Suite).
+* "Oficial scientific documents" are produced by [academic journals](https://en.wikipedia.org/wiki/Academic_journal), and are titically *scholary articles* that was submited to a [scholarly peer review](https://en.wikipedia.org/wiki/Scholarly_peer_review) process and to a [legal deposit](https://en.wikipedia.org/wiki/Legal_deposit), and later are archived in a [permanent scientific repository](https://en.wikipedia.org/wiki/Digital_library) (as PubMed Central ou SciELO). The main document format in the repositories is [JATS](https://en.wikipedia.org/wiki/Journal_Article_Tag_Suite).
 
 * "Official techinical documents" are produced by [standards developing organization](https://en.wikipedia.org/wiki/Standards_organization) (as ISO, W3C, and local ones), and are tipically [technical standards](https://en.wikipedia.org/wiki/Technical_standard) (plus some "oficial techinical reports"). They are tipically maintained in local repositories, like [RFC index](https://tools.ietf.org/rfc/index). The main document format in the repositories is HTML, but there are some effort to adopt a richer XML format as [ISOSTS](http://www.iso.org/schema/isosts/v1.0/doc/).
 
@@ -20,10 +20,11 @@ All these "official Truth" documents have a life cycle that starts with the [man
 * "Simple-JATS Level-1" = "Simple-AKN Level 1" = ... = **Simple-Truth Level 1**
 * **Level 2** and forward exists only in a splitted form:
 
-   * Science tradiction: "Simple-JATS Level-2", "Simple-JATS Level-3" 
-   * Brasilian Legal tradiction: "Simple-LexML Level-2", "Simple-LexML Level-3" 
+   * Science tradition: **Simple-JATS Level-2**, **Simple-JATS Level-3** 
+   * Brasilian Legal tradition: **Simple-LexML Level-2**, **Simple-LexML Level-3** 
    * ... 
 * ... **Level 4** is the final format, "pure JATS", "pure AKN", "pure LexML".
+
 
 ## Non-XML flavors
 
