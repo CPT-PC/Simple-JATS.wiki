@@ -6,11 +6,28 @@ Official scientific, technical and legal documents are used as "proof of Truth",
 
 * Legal documents (legislation) are produced by  governing bodies  (typically a [legislatures](https://en.wikipedia.org/wiki/Legislature)), and are tipically [legal acts](http://legal.eli-legislation-schemaorg.appspot.com/Legislation) (enforceable or not). They are tipically maintained in local repositories, like [N-Lex](http://eur-lex.europa.eu/n-lex/). The main document format in the repositories is HTML, but there are some effort to adopt a richer XML format as [AKN](https://en.wikipedia.org/wiki/Akoma_Ntoso).
 
-All these "official Truth" documents have a life cycle that starts with the [manuscript](https://en.wikipedia.org/wiki/Manuscript_(publishing)), and all has a big legacy &mdash; a large volume of old documents not yet converted to a richer and more structured format. In both process, the legacy convertion, and manuscript production, there are automated tools that helps in the task to transform poor/unstructued document in richer one. This automated process need an [intermediate representation](https://en.wikipedia.org/wiki/Intermediate_representation), that we named **Simple Truth intermediate representation**.
+All these "official Truth" documents have a life cycle that starts with the [manuscript](https://en.wikipedia.org/wiki/Manuscript_(publishing)), and all has a big legacy &mdash; a large volume of old documents not yet converted to a richer and more structured XML format. In both process, the legacy convertion, and manuscript production, there are automated tools that helps in the task to transform poor/unstructued document in richer one. This automated process need an (standard!) [intermediate representation](https://en.wikipedia.org/wiki/Intermediate_representation), that we named **Simple Truth intermediate representation**.
 
 ## Levels of complexity
 
 ... Levels of complexity, or maturity in the process...
+
+## Split into specialized traditions
+
+... level 0 and level 1 are "general formats".. level 2 and forward are specilized ...
+
+* "Simple-JATS Level-0" = "Simple-AKN Level 0" = ... = **Simple-Truth Level 0**
+* "Simple-JATS Level-1" = "Simple-AKN Level 1" = ... = **Simple-Truth Level 1**
+* **Level 2** and forward exists only in a splitted form:
+
+   * Science tradiction: "Simple-JATS Level-2", "Simple-JATS Level-3" 
+   * Brasilian Legal tradiction: "Simple-LexML Level-2", "Simple-LexML Level-3" 
+   * ... 
+* ... **Level 4** is the final format, "pure JATS", "pure AKN", "pure LexML".
+
+## Non-XML flavors
+
+Levels 0,1,2,3 have "HTML alternative representations" ... HTML5 and HTML5 with Microdata or Microformat (RDFa Lite) ...
 
 ## Versions
 
