@@ -1,3 +1,5 @@
+# Introduction
+
 Official scientific, technical and legal documents are used as "proof of Truth", that is, as [evidence](https://en.wikipedia.org/wiki/Evidence_(law)) in scientific, technical and juridical decisions. The "official" classification comes with the "authoritative community" of each branch:
 
 * "Oficial scientific documents" are produced by [academic journals](https://en.wikipedia.org/wiki/Academic_journal), and are titically *scholary articles* that was submited to a [scholarly peer review](https://en.wikipedia.org/wiki/Scholarly_peer_review) process and to a [legal deposit](https://en.wikipedia.org/wiki/Legal_deposit), and later are archived in a [permanent scientific repository](https://en.wikipedia.org/wiki/Digital_library) (as PubMed Central ou SciELO). The main document format in the repositories is [JATS](https://en.wikipedia.org/wiki/Journal_Article_Tag_Suite).
@@ -34,7 +36,7 @@ Levels 0,1,2,3 have "HTML [reversible](https://en.wikipedia.org/wiki/Reversible_
 
 ... Versions of the reference-format (eg. JATS v1.0 and JATS v1.1) ... and versions of the format...
 
-## Objectives
+# Objectives
 
 The Simple Truth Format conventions and recommendations serves  two main purposes:
 
