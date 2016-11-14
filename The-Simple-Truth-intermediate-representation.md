@@ -28,7 +28,7 @@ All these "official Truth" documents have a life cycle that starts with the [man
 
 ## Non-XML flavors
 
-Levels 0,1,2,3 have "HTML alternative representations" ... HTML5 and HTML5 with Microdata or Microformat (RDFa Lite) ...
+Levels 0,1,2,3 have "HTML [reversible](https://en.wikipedia.org/wiki/Reversible_process_(thermodynamics)) representations" ... HTML5 and HTML5 with Microdata or Microformat (RDFa Lite) ...
 
 ## Versions
 
