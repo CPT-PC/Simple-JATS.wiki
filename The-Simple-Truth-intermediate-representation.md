@@ -10,7 +10,7 @@ All these "official Truth" documents have a life cycle that starts with the [man
 
 ## Levels of complexity
 
-... Levels of complexity, or maturity in the process...
+... Levels of complexity (validation complexity), or maturity in the process of converting free-HTML into controlled-XML...
 
 ## Split into specialized traditions
 
