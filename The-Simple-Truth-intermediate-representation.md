@@ -36,7 +36,7 @@ Levels 0,1,2,3 have "HTML [reversible](https://en.wikipedia.org/wiki/Reversible_
 
 ## Objectives
 
-The Simple Truth conventions and recommendations serves  two main purposes:
+The Simple Truth Format conventions and recommendations serves  two main purposes:
 * to offer a less detailed XML format than JATS, AKN, etc. for each step of the tagging process, or each "maturity level" of a publication;
 * to offer a standard "consistent mapping-to-HTML5 rules", to be used as alternative representation in editing and tagging process.   
 
