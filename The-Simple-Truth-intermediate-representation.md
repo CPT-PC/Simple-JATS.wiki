@@ -46,4 +46,4 @@ The Simple Truth Format conventions and recommendations serves  two main purpose
 
 And the conventions can be used as a **_reference model_ in intermediate representations**,
 
-3\. Reference model for workflow and backtracking, in filtering, revision or pattern recognition tasks.
+3\. Reference model for workflow and [backtracking](https://github.com/CPT-PC/Simple-JATS/wiki/Reference-model-for-backtracking-in-intermediate-representations), in filtering, revision or pattern recognition tasks.
