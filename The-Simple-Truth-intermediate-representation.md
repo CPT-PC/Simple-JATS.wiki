@@ -44,3 +44,6 @@ The Simple Truth Format conventions and recommendations serves  two main purpose
 
 2. to offer a standard "consistent mapping-to-HTML5 rules", to be used as alternative representation in editing and tagging process.   
 
+And the conventions can be used as a **_reference model_ in intermediate representations**,
+
+3\. Reference model for workflow and backtracking, in filtering, revision or pattern recognition tasks.
