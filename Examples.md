@@ -1,7 +1,8 @@
+[Context analysis](https://en.wikipedia.org/wiki/Context-sensitive_grammar) is a parsing or convertion procedure, that must be avoid when is not precise and objective... 
 
 ## Perfect mapping HTML5-JATS tags ##
 
-With these tags, the convertion from a XHTML-Simple-JATS to XML-Simple-JATS not need any context analysis to confirm its semantic. 
+With these tags, the convertion from a XHTML-Simple-JATS to XML-Simple-JATS is context-free, not need any context analysis to confirm its semantic.
     
 | JATS tag  |  HTML5 tag |
 |-----  |  ------|
