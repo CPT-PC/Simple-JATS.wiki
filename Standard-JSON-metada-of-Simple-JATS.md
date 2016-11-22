@@ -11,4 +11,5 @@ The main XML fragments, usefull as metadata are at `front` and `back` JATS eleme
 
  * `/article/back//ref-list`: ...
 
-
+##  Rationale ##
+With samples of [jats4r.org/validator](http://jats4r.org/validator/)...
