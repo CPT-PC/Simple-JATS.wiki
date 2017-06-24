@@ -4,7 +4,7 @@
 
 With these tags, the convertion from a XHTML-Simple-JATS to XML-Simple-JATS is context-free, not need any context analysis to confirm its semantic.
     
-| JATS tag  |  HTML5 tag |
+| JATS tag and attributes  |  HTML5 tag and attributes|
 |-----  |  ------|
 [abbrev](https://jats.nlm.nih.gov/publishing/tag-library/1.1/element/abbrev.html) | [abbr](https://developer.mozilla.org/en/docs/Web/HTML/Element/abbr)
 [article](https://jats.nlm.nih.gov/publishing/tag-library/1.1/element/article.html) | [article](https://developer.mozilla.org/en/docs/Web/HTML/Element/article)
@@ -12,14 +12,15 @@ With these tags, the convertion from a XHTML-Simple-JATS to XML-Simple-JATS is c
 [sec](https://jats.nlm.nih.gov/publishing/tag-library/1.1/element/sec.html) | [section](https://developer.mozilla.org/en/docs/Web/HTML/Element/section)
 [table](https://jats.nlm.nih.gov/publishing/tag-library/1.1/element/table.html) | [table](https://developer.mozilla.org/en/docs/Web/HTML/Element/table)
 ...|...
-[bold](https://jats.nlm.nih.gov/publishing/tag-library/1.1/element/bold.html) | [b](https://developer.mozilla.org/en/docs/Web/HTML/Element/b)
-[code](https://jats.nlm.nih.gov/publishing/tag-library/1.1/element/code.html) | [code](https://developer.mozilla.org/en/docs/Web/HTML/Element/code)
-[italic](https://jats.nlm.nih.gov/publishing/tag-library/1.1/element/italic.html) | [i](https://developer.mozilla.org/en/docs/Web/HTML/Element/i)
+[bold](https://jats.nlm.nih.gov/publishing/tag-library/1.1/element/bold.html) `toogle=no`| [b](https://developer.mozilla.org/en/docs/Web/HTML/Element/b)
+[bold](https://jats.nlm.nih.gov/publishing/tag-library/1.1/element/bold.html) | [strong](https://developer.mozilla.org/en/docs/Web/HTML/Element/strong)
+[italic](https://jats.nlm.nih.gov/publishing/tag-library/1.1/element/italic.html) `toogle=no` | [i](https://developer.mozilla.org/en/docs/Web/HTML/Element/i)
+[italic](https://jats.nlm.nih.gov/publishing/tag-library/1.1/element/italic.html) | [em](https://developer.mozilla.org/en/docs/Web/HTML/Element/em)
 [sub](https://jats.nlm.nih.gov/publishing/tag-library/1.1/element/sub.html) | [sub](https://developer.mozilla.org/en/docs/Web/HTML/Element/sub)
 [sup](https://jats.nlm.nih.gov/publishing/tag-library/1.1/element/sup.html) | [sup](https://developer.mozilla.org/en/docs/Web/HTML/Element/sup)
 ...|...
 
-Notice: the `table`, `sub`, `sup`  tags are also name-equivalences, but only `table`  is a module imported from HTML. MathML is also a commom module.
+Notice: the `table`, `sub`, `sup`  tags are also name-equivalences, but only `table`  is a module imported from HTML. MathML is also a commom module. 
 
 ## Perfect XSLT JATS-to-HTML5 mapping  ##
 ... "perfect and complete" and "perfect but incomplete" mapping...
@@ -36,7 +37,7 @@ JATS: code and preformated with attributes.
 * [HTML5 rec.](https://www.w3.org/TR/html5/text-level-semantics.html#the-code-element) suggested use of a kind of [Microformat](https://en.wikipedia.org/wiki/Microformat) conventions to semantic in the `code` tag.
 * need review:
 
-  * JATS's `graphic` and `@xlink:href` to HTML5's `img` ad `@src`
+  * JATS's `graphic` and `@xlink:href` to HTML5's `img` and `@src`
   * JATS inline [`//p//preformat`](https://jats.nlm.nih.gov/publishing/tag-library/1.1/element/preformat.html) (valid?? render as inline??) to  [`kbd`](https://www.w3.org/TR/html-markup/kbd.html).
   * JATS full block [`//preformat[not(../p)]`](https://jats.nlm.nih.gov/publishing/tag-library/1.1/element/preformat.html) to HTML5 [pre](https://www.w3.org/TR/html-markup/pre.html).
   * ...see table...
